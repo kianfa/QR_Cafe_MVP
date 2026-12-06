@@ -1,0 +1,6 @@
+import Link from 'next/link'
+import { ArrowUpLeft, Coffee, Stamp, Flower2 } from 'lucide-react'
+
+export default function HomePage() {
+  return <main className="entry-page" dir="rtl"><div className="entry-flower entry-flower-top">✿</div><div className="entry-flower entry-flower-bottom">❧</div><div className="entry-content"><span className="demo-tag entry-tag">نسخه آزمایشی</span><div className="entry-brand"><Flower2 aria-hidden="true" /> کافه لیلاک</div><p className="eyebrow">باشگاه وفاداری مشتریان</p><h1>هر فنجان،<br /><em>یک خاطره‌ی شیرین</em></h1><p className="entry-copy">به دنیای کوچک و دوست‌داشتنی لیلاک خوش آمدید.<br />برای شروع، نمای دلخواهتان را انتخاب کنید.</p><div className="entry-links"><Link href="/staff" className="entry-link staff-entry"><span className="entry-link-icon"><Stamp /></span><span><strong>پنل کارکنان</strong><small>مدیریت درخواست‌ها و مشتریان</small></span><ArrowUpLeft className="entry-arrow" /></Link><Link href="/c/lilac" className="entry-link customer-entry"><span className="entry-link-icon"><Coffee /></span><span><strong>کارت وفاداری مشتری</strong><small>مشاهده مهرها و جوایز</small></span><ArrowUpLeft className="entry-arrow" /></Link></div><div className="entry-foot"><span /> نسخه نمایشی · کافه لیلاک <span /></div></div></main>
+}
